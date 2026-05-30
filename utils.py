@@ -38,10 +38,7 @@ def exibir_menu():
     print("-" * 35)
 
 
-# ──────────────────────────────────────────────
 #  Leitura e validação de entradas
-# ──────────────────────────────────────────────
-
 def ler_nota(label):
     """Lê e valida uma nota entre 0 e 10. Retorna o valor float."""
     while True:
@@ -95,10 +92,8 @@ def ler_nota_final():
     return ler_nota("Nota da prova final")
 
 
-# ──────────────────────────────────────────────
-#  Ações do menu
-# ──────────────────────────────────────────────
 
+#  Ações do menu
 def cadastrar_disciplina(historico):
     """Lê nome e notas e adiciona ao histórico.
 
@@ -180,7 +175,7 @@ def excluir_disciplina(historico):
         print("  Exclusão cancelada.")
         return
 
-    # [CORREÇÃO] Trata entrada não-numérica que causaria ValueError
+    #Trata entrada não-numérica que causaria ValueError
     try:
         escolha = int(escolha)
     except ValueError:

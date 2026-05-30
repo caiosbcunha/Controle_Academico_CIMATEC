@@ -8,10 +8,7 @@ from tkinter import messagebox
 import usuarios
 
 
-# ──────────────────────────────────────────────
 #  Janela de Login
-# ──────────────────────────────────────────────
-
 class TelaLogin:
     """Tela de login e cadastro do sistema acadêmico."""
 
@@ -32,10 +29,8 @@ class TelaLogin:
 
         self._construir_interface()
 
-    # ------------------------------------------------------------------
-    #  Construção da interface
-    # ------------------------------------------------------------------
 
+    #  Construção da interface
     def _construir_interface(self):
         """Monta os três frames: título, formulário e botões."""
 
@@ -94,10 +89,7 @@ class TelaLogin:
             command=self._cadastrar_usuario,
         ).grid(row=0, column=1, padx=8)
 
-    # ------------------------------------------------------------------
     #  Ações dos botões
-    # ------------------------------------------------------------------
-
     def _fazer_login(self):
         """Valida os campos e autentica o usuário."""
         nome  = self.entrada_usuario.get().strip()
@@ -146,10 +138,7 @@ class TelaLogin:
             )
 
 
-# ──────────────────────────────────────────────
 #  Ponto de entrada da interface
-# ──────────────────────────────────────────────
-
 def iniciar(ao_autenticar):
     """Cria e exibe a janela de login.
 
